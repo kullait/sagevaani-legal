@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SageVaani — Delete My Account</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0A0A0F;
+            color: #F5F0EB;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            width: 100%;
+            padding: 40px 24px;
+        }
+        .brand {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .brand-icon { font-size: 36px; }
+        .brand-name {
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #FF6F00;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+        .section {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #FF6F00;
+            margin-bottom: 12px;
+        }
+        p, li {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #ccc;
+        }
+        ul {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+        li { margin-bottom: 6px; }
+        .steps {
+            counter-reset: step;
+            list-style: none;
+            padding-left: 0;
+        }
+        .steps li {
+            counter-increment: step;
+            padding-left: 36px;
+            position: relative;
+            margin-bottom: 12px;
+        }
+        .steps li::before {
+            content: counter(step);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 24px;
+            height: 24px;
+            background: #FF6F00;
+            color: #0A0A0F;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .highlight {
+            background: rgba(255,111,0,0.1);
+            border: 1px solid rgba(255,111,0,0.3);
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 16px;
+        }
+        .highlight p { color: #F5F0EB; }
+        .warning {
+            background: rgba(255,50,50,0.1);
+            border: 1px solid rgba(255,50,50,0.3);
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 16px;
+        }
+        .warning p { color: #ff8a80; }
+        a {
+            color: #FF6F00;
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        .email-link {
+            display: inline-block;
+            padding: 10px 24px;
+            background: #FF6F00;
+            color: #0A0A0F;
+            font-weight: 700;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 12px;
+        }
+        .email-link:hover {
+            background: #E65100;
+            text-decoration: none;
+        }
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 32px;
+            color: #999;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="brand">
+            <div class="brand-icon">&#x1F9D8;</div>
+            <div class="brand-name">SAGEVAANI</div>
+        </div>
+
+        <h1>Delete My Account</h1>
+
+        <div class="section">
+            <h2>How Accounts Work in SageVaani</h2>
+            <p>SageVaani does not require an account to use. You can use all features without signing in.</p>
+            <p style="margin-top: 8px;">If you signed in with Google, your account is used <strong>only</strong> for cloud backup of your app data. We do not create a separate SageVaani account — we use your Google identity through Firebase Authentication.</p>
+        </div>
+
+        <div class="section">
+            <h2>Delete Account &amp; All Data</h2>
+            <p>To completely delete your account and all associated data:</p>
+
+            <h2 style="margin-top: 20px;">Step A: In-App Sign Out</h2>
+            <ol class="steps">
+                <li>Open <strong>SageVaani</strong></li>
+                <li>Go to the <strong>Profile</strong> tab</li>
+                <li>Tap <strong>Sign Out</strong></li>
+            </ol>
+
+            <h2 style="margin-top: 20px;">Step B: Clear Local Data</h2>
+            <ol class="steps">
+                <li>Open phone <strong>Settings</strong> &rarr; <strong>Apps</strong></li>
+                <li>Find <strong>SageVaani</strong></li>
+                <li>Tap <strong>Storage</strong> &rarr; <strong>Clear Data</strong></li>
+            </ol>
+
+            <h2 style="margin-top: 20px;">Step C: Request Cloud Deletion</h2>
+            <p>Email us to permanently delete your Firebase Authentication record and all cloud backup data:</p>
+            <a href="mailto:kullait@gmail.com?subject=SageVaani%20Account%20Deletion%20Request&body=Please%20delete%20my%20account%20and%20all%20associated%20data.%0A%0AMy%20Google%20account%20email%3A%20%5Byour%20email%5D" class="email-link">Request Account Deletion</a>
+
+            <div class="warning">
+                <p><strong>This is permanent.</strong> Once we delete your cloud data, it cannot be recovered. All conversations, journal entries, progress, and backup data will be permanently removed.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>What Gets Deleted</h2>
+            <ul>
+                <li><strong>Firebase Authentication record</strong> — Your sign-in identity</li>
+                <li><strong>Cloud backup</strong> — All Firestore data (conversations, journals, wisdom, progress)</li>
+                <li><strong>Local data</strong> — All on-device app storage (via Clear Data)</li>
+            </ul>
+            <div class="highlight">
+                <p>We will process your deletion request within <strong>7 business days</strong> and confirm via email once complete.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Data Retained After Deletion</h2>
+            <p><strong>None.</strong> SageVaani does not retain any user data after account deletion. We do not use analytics, advertising, or any service that would retain your data independently.</p>
+            <p style="margin-top: 8px;">AI providers (Google Gemini, Groq) process messages ephemerally and do not store conversation data.</p>
+        </div>
+
+        <a href="index.html" class="back-link">&larr; Back to SageVaani Legal</a>
+    </div>
+</body>
+</html>
